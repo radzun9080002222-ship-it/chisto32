@@ -1,0 +1,26 @@
+{
+  "city": "Брянск",
+  "cityForms": {
+    "name": "Брянск",
+    "prepositional": "Брянске",
+    "genitive": "Брянска"
+  },
+  "region": "Брянская область",
+  "domain": "chisto32.ru",
+  "pricingGroup": "ordinary",
+  "rates": [
+    150,
+    230,
+    370,
+    450,
+    280,
+    410,
+    500
+  ],
+  "minimumVisit": 6000,
+  "metrikaId": 114980150,
+  "webmasterVerification": "f586a1df27582c81",
+  "heroPath": "images/hero-chisto32.webp",
+  "ogPath": "images/og-chisto32.jpg",
+  "heroLandmark": "Набережная Десны у Славянской площади"
+}
